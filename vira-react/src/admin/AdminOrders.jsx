@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import './Admin.css'
 
-const API = 'http://localhost:5000/api/orders'
+const API = 'https://vira-38j4.onrender.com/api/orders'
 
 function adminHeaders() {
   return {

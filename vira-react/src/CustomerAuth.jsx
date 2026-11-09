@@ -35,7 +35,7 @@ function CustomerAuth() {
       const endpoint = isRegister ? 'register' : 'login'
 
       const response = await fetch(
-        `http://localhost:5000/api/auth/${endpoint}`,
+        `https://vira-38j4.onrender.com/api/auth/${endpoint}`,
         {
           method: 'POST',
           headers: {

@@ -33,7 +33,7 @@ function ContactMessage() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/contact-messages',
+        'https://vira-38j4.onrender.com/api/contact-messages',
         {
           method: 'POST',
           headers: {

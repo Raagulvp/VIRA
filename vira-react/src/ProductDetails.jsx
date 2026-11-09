@@ -18,7 +18,7 @@ function ReviewsList({ productId }) {
   useEffect(() => {
     if (!productId) return
 
-    fetch(`http://localhost:5000/api/products/${productId}/reviews`)
+    fetch(`https://vira-38j4.onrender.com/api/products/${productId}/reviews`)
       .then((res) => {
         if (!res.ok) throw new Error('Failed to load reviews')
         return res.json()
@@ -75,14 +75,14 @@ function ReviewsList({ productId }) {
                 className="review-image-button"
                 onClick={() =>
                   setSelectedImage(
-                    `http://localhost:5000${review.image}`
+                    `https://vira-38j4.onrender.com${review.image}`
                   )
                 }
                 aria-label="View review image"
               >
                 <img
                   className="review-image"
-                  src={`http://localhost:5000${review.image}`}
+                  src={`https://vira-38j4.onrender.com${review.image}`}
                   alt={`Review by ${review.customerName}`}
                 />
               </button>
@@ -146,7 +146,7 @@ function ProductDetails({ product, onBack, onAddToCart, onBuyNow }) {
     if (!image) return ''
     return image.startsWith('http') || image.startsWith('/')
     ? image
-    : `http://localhost:5000/${image}`
+    : `https://vira-38j4.onrender.com/${image}`
   }
   
   function handleAddToCart() {
@@ -374,7 +374,7 @@ function ProductDetails({ product, onBack, onAddToCart, onBuyNow }) {
 
             try {
               const response = await fetch(
-                `http://localhost:5000/api/products/${productId}/reviews`,
+                `https://vira-38j4.onrender.com/api/products/${productId}/reviews`,
                 {
                   method: 'POST',
                   body: formData,

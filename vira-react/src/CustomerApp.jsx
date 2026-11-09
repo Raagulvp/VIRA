@@ -77,7 +77,7 @@ function App(){
   const [products, setProducts] = useState([])
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/products')
+    fetch('https://vira-38j4.onrender.com/api/products')
       .then(response => {
         if (!response.ok) {
           throw new Error('Failed to fetch products')
@@ -278,7 +278,7 @@ function App(){
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/customer/account',
+        'https://vira-38j4.onrender.com/api/customer/account',
         {
           method: 'DELETE',
           headers: {
@@ -506,7 +506,7 @@ function App(){
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/customer/orders',
+        'https://vira-38j4.onrender.com/api/customer/orders',
         {
           headers: {
             Authorization: `Bearer ${customerToken}`,
@@ -1091,7 +1091,7 @@ if (location.pathname === '/cart') {
                       product.image.startsWith('http') ||
                       product.image.startsWith('/')
                         ? product.image
-                        : `http://localhost:5000/${product.image}`
+                        : `https://vira-38j4.onrender.com/${product.image}`
                     }
                     alt={product.name}
                     onError={(event) => {

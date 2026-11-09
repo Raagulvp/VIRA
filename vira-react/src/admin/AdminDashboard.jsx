@@ -13,7 +13,7 @@ const emptyProduct = {
   colors: [],
 }
 
-const API = 'http://localhost:5000/api/products'
+const API = 'https://vira-38j4.onrender.com/api/products'
 
 
 function adminHeaders() {
@@ -54,7 +54,7 @@ function AdminDashboard({ onLogout }) {
 
   async function loadReviews() {
     try {
-      const response = await fetch('http://localhost:5000/api/admin/reviews', {
+      const response = await fetch('https://vira-38j4.onrender.com/api/admin/reviews', {
         headers: adminHeaders(),
       })
 
@@ -76,7 +76,7 @@ function AdminDashboard({ onLogout }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/reviews/${review._id}`,
+        `https://vira-38j4.onrender.com/api/admin/reviews/${review._id}`,
         {
           method: 'DELETE',
           headers: adminHeaders(),
@@ -125,7 +125,7 @@ function AdminDashboard({ onLogout }) {
 
   async function loadOrders() {
     try {
-      const response = await fetch('http://localhost:5000/api/orders', {
+      const response = await fetch('https://vira-38j4.onrender.com/api/orders', {
         headers: adminHeaders(),
       })
 
@@ -147,7 +147,7 @@ function AdminDashboard({ onLogout }) {
   async function loadCustomers() {
       try {
           const response = await fetch(
-              'http://localhost:5000/api/admin/customers',
+              'https://vira-38j4.onrender.com/api/admin/customers',
               {
                   headers: adminHeaders(),
               }
@@ -185,7 +185,7 @@ function AdminDashboard({ onLogout }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/customers/${customerId}`,
+        `https://vira-38j4.onrender.com/api/admin/customers/${customerId}`,
         {
           method: 'DELETE',
           headers: adminHeaders(),
@@ -212,7 +212,7 @@ function AdminDashboard({ onLogout }) {
   async function loadLoginHistory() {
     try {
       const response = await fetch(
-        'http://localhost:5000/api/admin/customer-login-history',
+        'https://vira-38j4.onrender.com/api/admin/customer-login-history',
         {
           headers: adminHeaders(),
         }
@@ -241,7 +241,7 @@ function AdminDashboard({ onLogout }) {
   async function loadContactMessages() {
     try {
       const response = await fetch(
-        'http://localhost:5000/api/admin/contact-messages',
+        'https://vira-38j4.onrender.com/api/admin/contact-messages',
         {
           headers: adminHeaders(),
         }
@@ -362,7 +362,7 @@ function AdminDashboard({ onLogout }) {
   async function updateMessageStatus(id, status) {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/contact-messages/${id}/status`,
+        `https://vira-38j4.onrender.com/api/admin/contact-messages/${id}/status`,
         {
           method: 'PATCH',
           headers: adminHeaders(),
@@ -393,7 +393,7 @@ function AdminDashboard({ onLogout }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/contact-messages/${id}`,
+        `https://vira-38j4.onrender.com/api/admin/contact-messages/${id}`,
         {
           method: 'DELETE',
           headers: adminHeaders(),
