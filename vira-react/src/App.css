@@ -4223,6 +4223,51 @@ textarea {
   }
 }
 
+@media screen and (max-width: 430px) {
+
+  .hero-slide-0 .hero-content p:first-child,
+  .hero-slide-1 .hero-content p:first-child,
+  .hero-slide-2 .hero-content p:first-child,
+  .hero-slide-3 .hero-content p:first-child,
+  .hero-slide-4 .hero-content p:first-child,
+  .hero-slide-5 .hero-content p:first-child,
+  .hero-slide-6 .hero-content p:first-child {
+    font-size: 7px !important;
+  }
+
+  .hero-slide-0 .hero-content h2,
+  .hero-slide-1 .hero-content h2,
+  .hero-slide-2 .hero-content h2,
+  .hero-slide-3 .hero-content h2,
+  .hero-slide-4 .hero-content h2,
+  .hero-slide-5 .hero-content h2,
+  .hero-slide-6 .hero-content h2 {
+    font-size: 11px !important;
+  }
+
+  .hero-slide-0 .hero-content p:not(:first-child),
+  .hero-slide-1 .hero-content p:not(:first-child),
+  .hero-slide-2 .hero-content p:not(:first-child),
+  .hero-slide-3 .hero-content p:not(:first-child),
+  .hero-slide-4 .hero-content p:not(:first-child),
+  .hero-slide-5 .hero-content p:not(:first-child),
+  .hero-slide-6 .hero-content p:not(:first-child) {
+    font-size: 7px !important;
+  }
+
+  .hero-slide-0 .hero-content button,
+  .hero-slide-1 .hero-content button,
+  .hero-slide-2 .hero-content button,
+  .hero-slide-3 .hero-content button,
+  .hero-slide-4 .hero-content button,
+  .hero-slide-5 .hero-content button,
+  .hero-slide-6 .hero-content button {
+    font-size: 7px !important;
+    padding: 5px 9px !important;
+  }
+}
+
+
 @media (min-width: 1001px) {
   .hero-slider {
     height: calc(100dvh - 82px) !important;
